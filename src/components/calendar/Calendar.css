@@ -2,10 +2,15 @@
 .calendar-container {
     background: transparent;
     border-radius: var(--radius-xl);
-    overflow: hidden;
+    overflow-x: hidden;
+    overflow-y: auto;
     display: flex;
     flex-direction: column;
     height: 100%;
+}
+
+.calendar-container > section {
+    min-height: 0;
 }
 
 .calendar-header {

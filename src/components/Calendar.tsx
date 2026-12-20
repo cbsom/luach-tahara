@@ -107,7 +107,7 @@ export const Calendar: React.FC<CalendarProps> = ({
             className="calendar-days"
             style={
               {
-                gridTemplateRows: `repeat(${monthInfo.weeksNeeded}, 1fr)`,
+                gridTemplateRows: `repeat(${monthInfo.weeksNeeded}, minmax(min-content, 1fr))`,
                 '--weeks': monthInfo.weeksNeeded,
                 flex: 1,
               } as React.CSSProperties
